@@ -98,3 +98,14 @@ li input[type="checkbox"]{
   cursor: pointer;
   transition: background-color 0.5s ease;
 }
+.edit-button {
+  padding: 6px 6px;
+  border-radius: 7px;
+  border: none;
+  margin-left: 5px;
+  background-color: rgb(114, 180, 219);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
