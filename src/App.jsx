@@ -21,7 +21,7 @@ function App() {
       return
     }
 
-    const exists = toDoList.filter((task) => task.text.toLowerCase() === newText.toLowerCase())
+    const exists = toDoList.some((task) => task.text.toLowerCase() === newText.toLowerCase())
 
     if(exists){
       alert('Task is aready in your todo list')
