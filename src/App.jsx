@@ -68,7 +68,7 @@ function App() {
   
   return (
     <div className="to-do-container">
-       <h1>To Do List📋</h1>
+       <h1>To Do APP</h1>
        
        <div className='input-container'>
           <input type="text" placeholder='Enter Todo here...' 
